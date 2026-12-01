@@ -1,5 +1,6 @@
 db.commands.insertMany([
   {
+    _id: "command-1",
     customer: {
       id: "customer-1",
       name: "Alice Martin",
@@ -17,6 +18,7 @@ db.commands.insertMany([
   },
 
   {
+    _id: "command-2",
     customer: {
       id: "customer-2",
       name: "Nassim Bernard",
@@ -34,6 +36,7 @@ db.commands.insertMany([
   },
 
   {
+    _id: "command-3",
     customer: {
       id: "customer-1",
       name: "Alice Martin",
@@ -57,6 +60,7 @@ db.commands.insertMany([
   },
 
   {
+    _id: "command-4",
     customer: {
       id: "customer-2",
       name: "Nassim Bernard",
@@ -74,6 +78,7 @@ db.commands.insertMany([
   },
 
   {
+    _id: "command-5",
     customer: {
       id: "customer-3",
       name: "Julie Robert",
@@ -97,6 +102,7 @@ db.commands.insertMany([
   },
 
   {
+    _id: "command-6",
     customer: {
       id: "customer-3",
       name: "Julie Robert",
@@ -126,6 +132,7 @@ db.commands.insertMany([
   },
 
   {
+    _id: "command-7",
     customer: {
       id: "customer-1",
       name: "Alice Martin",

@@ -1,5 +1,6 @@
 db.products.insertMany([
   {
+    _id: "product-1",
     name: "Laptop Pro 14",
     variants: [
       {
@@ -21,6 +22,7 @@ db.products.insertMany([
   },
 
   {
+    _id: "product-2",
     name: "Laptop Air 13",
     variants: [
       {
@@ -42,6 +44,7 @@ db.products.insertMany([
   },
 
   {
+    _id: "product-3",
     name: "Laptop Ultra 16",
     variants: [
       {
@@ -63,6 +66,7 @@ db.products.insertMany([
   },
 
   {
+    _id: "product-4",
     name: "Laptop Mini",
     variants: [
       {
@@ -79,6 +83,7 @@ db.products.insertMany([
   },
 
   {
+    _id: "product-5",
     name: "Laptop Essential",
     variants: [
       {
